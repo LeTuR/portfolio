@@ -18,12 +18,31 @@ served via GitHub Pages.
 ## Structure
 
 ```
-index.html      Single-page site
-style.css       Styles
-assets/fonts/   Self-hosted woff2 (latin subset)
-img/            Images & favicon
-CNAME           Custom domain for GitHub Pages
+index.html              Single-page site
+style.css               Styles
+scripts/live-stats.sh   Writes live.json (thurbox latest release + stars) at deploy
+assets/fonts/           Self-hosted woff2 (latin subset)
+img/                    Images & favicon
+CNAME                   Custom domain for GitHub Pages
 ```
+
+## Live data
+
+The deploy workflow runs `scripts/live-stats.sh`, which asks the GitHub API for
+thurbox's latest release and star count and writes `live.json` next to the page.
+Every element with `data-live="version"` or `data-live="stars"` takes its value
+from it. The values written in `index.html` are the fallback: when the fetch
+fails, the deploy goes on and the page keeps them. Bump them now and then.
+
+```sh
+./scripts/live-stats.sh   # needs gh and jq; live.json is git-ignored
+```
+
+## Motion
+
+Scroll reveals, the typed `fleet` terminal, the reconcile loop and the star
+count-up all stand still under `prefers-reduced-motion: reduce`, and the loop
+only animates while it is on screen.
 
 ## Keeping the theme in sync with thurbox
 
@@ -58,5 +77,6 @@ python -m http.server 8000
 
 ## Deploy
 
-Pushes to `main` trigger the workflow, which publishes the repository root to
-GitHub Pages at the custom domain configured in `CNAME`.
+Pushes to `main` trigger the workflow, which fetches the live data and publishes
+the repository root to GitHub Pages at the custom domain configured in `CNAME`.
+GitHub Pages has no pull request previews: serve the branch locally to review it.

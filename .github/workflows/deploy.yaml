@@ -26,6 +26,12 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      - name: Fetch thurbox release and stars
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/live-stats.sh live.json
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
