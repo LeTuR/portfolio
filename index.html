@@ -17,7 +17,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arthur Cesare-Herriau</title>
-  <meta name="description" content="DevOps Engineer — Azure, Kubernetes, GitOps, and AI. Building Thurbox, a TUI agentic IDE.">
+  <meta name="description" content="DevOps Engineer — Azure, Kubernetes, GitOps and AI. Building Fleet and thurbox: coding agents on any machine, reconciled like Kubernetes.">
   <meta name="theme-color" content="#15120f">
   <link rel="canonical" href="https://arthur.thurbeen.eu/">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
@@ -26,11 +26,11 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arthur.thurbeen.eu/">
   <meta property="og:title" content="Arthur Cesare-Herriau — DevOps Engineer">
-  <meta property="og:description" content="DevOps Engineer — Azure, Kubernetes, GitOps, and AI. Building Thurbox, a TUI agentic IDE.">
+  <meta property="og:description" content="DevOps Engineer — Azure, Kubernetes, GitOps and AI. Building Fleet and thurbox: coding agents on any machine, reconciled like Kubernetes.">
   <meta property="og:image" content="https://arthur.thurbeen.eu/img/llama.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Arthur Cesare-Herriau — DevOps Engineer">
-  <meta name="twitter:description" content="DevOps Engineer — Azure, Kubernetes, GitOps, and AI. Building Thurbox, a TUI agentic IDE.">
+  <meta name="twitter:description" content="DevOps Engineer — Azure, Kubernetes, GitOps and AI. Building Fleet and thurbox: coding agents on any machine, reconciled like Kubernetes.">
   <meta name="twitter:image" content="https://arthur.thurbeen.eu/img/llama.png">
 
   <!-- AT Protocol identity -->
@@ -39,8 +39,6 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://public.api.bsky.app" crossorigin>
-  <!-- Fonts are self-hosted (see @font-face in style.css); preload the two that
-       paint above the fold so the arcade chrome doesn't swap in late. -->
   <link rel="preload" href="assets/fonts/press-start-2p-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
@@ -51,10 +49,10 @@
     <div class="container nav-inner">
       <a href="index.html" class="nav-name">🦙 ACH</a>
       <div class="nav-links">
+        <a href="#fleet">Fleet</a>
         <a href="#projects">Projects</a>
         <a href="#bluesky">Posts</a>
         <a href="#elsewhere">Elsewhere</a>
-        <a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener">Thurbox</a>
         <a href="https://github.com/LeTuR" target="_blank" rel="noopener">GitHub</a>
         <a href="https://sifa.id/p/arthurcesare.eurosky.social" target="_blank" rel="noopener">Sifa</a>
       </div>
@@ -65,7 +63,7 @@
     <div class="container header-inner">
       <p class="eyebrow">⚡ DevOps Engineer</p>
       <h1>Arthur Cesare&#8209;Herriau</h1>
-      <p class="hero-text">I build and ship cloud infrastructure, deploy AI-powered applications at scale, and spend my evenings building <strong>Thurbox</strong> — a TUI agentic IDE for running coding agents in parallel. Currently at <strong>Metyis</strong> in Paris. 🇫🇷</p>
+      <p class="hero-text">I build and ship cloud infrastructure, deploy AI-powered applications at scale, and spend my evenings building <strong>Fleet</strong> and <strong>thurbox</strong>: Fleet runs coding agents on any machine and reconciles them like Kubernetes, thurbox is the terminal interface on top. Currently at <strong>Metyis</strong> in Paris. 🇫🇷</p>
       <div class="hero-tags">
         <span>☁️ Azure</span>
         <span>☸️ Kubernetes</span>
@@ -73,14 +71,203 @@
         <span>🚀 CI/CD</span>
         <span>🤖 AI</span>
       </div>
+      <p class="live-line hero-live">
+        <a href="https://github.com/Thurbeen/thurbox/releases/latest" target="_blank" rel="noopener" class="live-chip"><span class="live-led" aria-hidden="true"></span>thurbox <span data-live="version">v3.31.6</span></a>
+        <a href="https://github.com/Thurbeen/thurbox" target="_blank" rel="noopener" class="live-chip">★ <span data-live="stars">122</span> on GitHub</a>
+      </p>
       <div class="hero-ctas">
-        <a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener" class="btn btn-primary">🤖 See Thurbox</a>
+        <a href="#fleet" class="btn btn-primary">🤖 See Fleet &amp; thurbox</a>
         <a href="#bluesky" class="btn btn-secondary">🦋 Latest posts</a>
       </div>
     </div>
   </header>
 
   <main>
+
+    <section id="fleet">
+      <div class="container">
+        <h2 class="reveal">🛠️ Fleet &amp; thurbox</h2>
+
+        <div class="project-feature reveal">
+          <div class="project-feature-media">
+            <div class="feature-terminal" data-typewriter>
+              <div class="term-header">
+                <span class="term-title">fleet · local</span>
+              </div>
+              <div class="feature-terminal-body">
+<code class="tw-cmd"><span class="t-prompt">$</span> <span class="tw-text">fleet apply -f fix-login.json</span></code>
+<code class="tw-cmd"><span class="t-prompt">$</span> <span class="tw-text">fleet list task</span></code>
+<code class="t-dim">NAME            PHASE      GENERATION</code>
+<code>fix-login       <span class="t-ok">Briefed</span>    1</code>
+<code>api-refactor    <span class="t-ok">Briefed</span>    2</code>
+<code>docs-pass       <span class="t-run">Spawning</span>   1</code>
+<code>review-412      <span class="t-dim">Pending</span>    1</code>
+<code class="tw-cmd"><span class="t-prompt">$</span> <span class="tw-text">fleet send fix-login "Run the tests too"</span></code>
+              </div>
+            </div>
+          </div>
+          <div class="project-feature-text">
+            <p class="project-feature-eyebrow">Active · Rust · MIT</p>
+            <h3><a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener">🤖 Fleet + thurbox</a></h3>
+            <p><strong>Fleet</strong> runs coding agents on this machine or one you reach over ssh, keeps each one to what you declared, lets them work together and follows their pull requests. <strong>thurbox</strong> is the terminal interface on top: every session of every Fleet in one list, the agent's live terminal beside it.</p>
+            <p>Claude Code, Codex, pi, opencode, kilo, omp, Qwen Code, Copilot CLI and Kimi Code run unmodified. Quit thurbox and they keep working.</p>
+            <p class="live-line">
+              <a href="https://github.com/Thurbeen/thurbox/releases/latest" target="_blank" rel="noopener" class="live-chip"><span class="live-led" aria-hidden="true"></span>latest <span data-live="version">v3.31.6</span></a>
+              <a href="https://github.com/Thurbeen/thurbox" target="_blank" rel="noopener" class="live-chip">★ <span data-live="stars" data-count>122</span> stars</a>
+            </p>
+            <div class="feature-ctas">
+              <a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener" class="btn btn-primary">Website</a>
+              <a href="https://github.com/Thurbeen/thurbox" target="_blank" rel="noopener" class="btn btn-secondary">Source</a>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title reveal">Declare it once, Fleet keeps it true</h3>
+        <p class="sub-note reveal">Like Kubernetes: a Task is a spec, and controllers run by <code>fleet up</code> reconcile it, sweep after sweep. <a href="https://thurbox.thurbeen.eu/docs/fleet.html" target="_blank" rel="noopener">What is Fleet →</a></p>
+        <ol class="loop reveal" data-live-panel data-stagger>
+          <li class="loop-step">
+            <span class="loop-n">01</span>
+            <h4>Declare</h4>
+            <p>A Task names the agent, the place, the repository and the brief.</p>
+            <code>fleet apply</code>
+          </li>
+          <li class="loop-step">
+            <span class="loop-n">02</span>
+            <h4>Compare</h4>
+            <p>Controllers read each spec and observe the runtime and the forge.</p>
+            <code>fleet up</code>
+          </li>
+          <li class="loop-step">
+            <span class="loop-n">03</span>
+            <h4>Act</h4>
+            <p>Make the workspace, start the session, type the brief. Intent first, so nothing starts twice.</p>
+            <code>runtime</code>
+          </li>
+          <li class="loop-step">
+            <span class="loop-n">04</span>
+            <h4>Write back</h4>
+            <p>Phase and session state go back to the status. A lost session is revived.</p>
+            <code>status</code>
+          </li>
+        </ol>
+        <div class="places reveal" role="group" aria-label="Places a session can run on">
+          <span class="places-k">Places</span>
+          <span class="place"><span class="place-led" aria-hidden="true"></span>local</span>
+          <span class="place"><span class="place-led" aria-hidden="true"></span>ssh</span>
+          <span class="place"><span class="place-led" aria-hidden="true"></span>WSL</span>
+          <span class="place"><span class="place-led" aria-hidden="true"></span>herdr</span>
+        </div>
+
+        <h3 class="sub-title reveal">Why it stands out</h3>
+        <div class="about-grid why-grid" data-stagger>
+          <div class="about-card reveal">
+            <div class="card-emoji">🌍</div>
+            <h3>Sessions on any machine</h3>
+            <p>A Task names its place: this machine, a server over ssh or a WSL distro. Fleet clones the workspace there and starts the agent. thurbox follows several Fleets in one list.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-emoji">☸️</div>
+            <h3>Declarative, like Kubernetes</h3>
+            <p>Tasks, TaskConfigs, EnvProviders, ChangeRequests and CronTasks are resources. Controllers reconcile them, and a session outlives a quit, a crash or a reboot.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-emoji">🤝</div>
+            <h3>Agents that work together</h3>
+            <p>A lead Task starts child Tasks; their questions and results come back to its inbox. Boards are event logs every Task reads. Start a lead from Slack or Discord, or any chat through a gateway connector.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-emoji">🔀</div>
+            <h3>Pull requests followed for you</h3>
+            <p>A worker declares its change; Fleet mirrors it on GitHub, GitLab, Bitbucket Cloud or Azure DevOps and brings review comments, CI results and merges to the agent's inbox.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-emoji">🧩</div>
+            <h3>Extend it</h3>
+            <p>Every thurbox pane is a Lua file you can rewrite, or ask an agent to. Fleet plugins add resource kinds and controllers, like CRDs and operators. Both have a gallery: <a href="https://thurbox.thurbeen.eu/mods.html" target="_blank" rel="noopener">mods</a> · <a href="https://thurbox.thurbeen.eu/fleet-plugins.html" target="_blank" rel="noopener">plugins</a>.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-emoji">🐑</div>
+            <h3>runtime-herdr</h3>
+            <p>For <a href="https://herdr.dev" target="_blank" rel="noopener">herdr</a> users: Fleet runs each Task as a herdr-core terminal that herdr's desktop app shows, beside or instead of tmux. <a href="https://thurbox.thurbeen.eu/docs/runtime/herdr-users.html" target="_blank" rel="noopener">Fleet in herdr</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="reveal">🧭 Around Fleet</h2>
+        <p class="section-note reveal">Built on Fleet or for it, all open source under <a href="https://github.com/Thurbeen" target="_blank" rel="noopener">Thurbeen</a>.</p>
+        <div class="project-grid" data-stagger>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/vega" target="_blank" rel="noopener">
+            <span class="project-kind">Mission Control</span>
+            <h3>VEGA</h3>
+            <p>One Fleet Task whose agent only dispatches work to worker Tasks, follows them and reports back.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/fleet-reviewer" target="_blank" rel="noopener">
+            <span class="project-kind">Fleet plugin</span>
+            <h3>fleet-reviewer</h3>
+            <p>Finds open pull and merge requests and starts one review Task per change, kept until it merges or closes.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/fleet-factory" target="_blank" rel="noopener">
+            <span class="project-kind">Fleet plugin</span>
+            <h3>fleet-factory</h3>
+            <p>A software factory on Fleet: ticket board to production and back, as infrastructure as code.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/thurview" target="_blank" rel="noopener">
+            <span class="project-kind">Agent skill</span>
+            <h3>thurview</h3>
+            <p>Your agent reviews an opened pull or merge request on the forge and keeps that review current until it merges.</p>
+          </a>
+          <a class="project-card reveal" href="https://thurbox.thurbeen.eu/mods.html" target="_blank" rel="noopener">
+            <span class="project-kind">thurbox mods</span>
+            <h3>Mods</h3>
+            <p>Info panel, code review, Fleet Lens, auto-continue and DOOM as a pane, plus community mods in the gallery.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/herdr-fleetlens" target="_blank" rel="noopener">
+            <span class="project-kind">herdr mod</span>
+            <h3>herdr-fleetlens</h3>
+            <p>Browse every Fleet resource kind from herdr, and a Fleet Sessions sidebar that wakes paused sessions.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/publish" target="_blank" rel="noopener">
+            <span class="project-kind">Agent skill</span>
+            <h3>publish</h3>
+            <p>Takes committed work through a gate, opens the pull or merge request, waits for CI and answers every review.</p>
+          </a>
+          <a class="project-card reveal" href="https://github.com/Thurbeen/agent-observability" target="_blank" rel="noopener">
+            <span class="project-kind">Observability</span>
+            <h3>agent-observability</h3>
+            <p>Grafana dashboards, Prometheus alerts and an OpenTelemetry quick-start for Fleet, thurbox and their agents.</p>
+          </a>
+        </div>
+
+        <div class="side-lists reveal">
+          <div class="side-list">
+            <h3>Websites</h3>
+            <ul>
+              <li><a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener">thurbox.thurbeen.eu</a> <span>docs, mods and plugins galleries</span></li>
+              <li><a href="https://arthur.thurbeen.eu/">arthur.thurbeen.eu</a> <span>this page</span></li>
+            </ul>
+          </div>
+          <div class="side-list">
+            <h3>Side projects</h3>
+            <ul>
+              <li><a href="https://github.com/LeTuR/mazet" target="_blank" rel="noopener">mazet</a> <span>az under several Azure identities, by directory</span></li>
+              <li><a href="https://github.com/LeTuR/iac-review" target="_blank" rel="noopener">iac-review</a> <span>agent skill for Terraform PR/MR reviews</span></li>
+              <li><a href="https://github.com/LeTuR/terraform-provider-sequence" target="_blank" rel="noopener">terraform-provider-sequence</a> <span>zero-padded sequences</span></li>
+              <li><a href="https://github.com/Thurbeen/gdcruiser" target="_blank" rel="noopener">gdcruiser</a> <span>rules for Godot scripts</span></li>
+            </ul>
+          </div>
+          <div class="side-list muted">
+            <h3>Archived</h3>
+            <ul>
+              <li><a href="https://github.com/Thurbeen/fleet" target="_blank" rel="noopener">Thurbeen/fleet</a> <span>Fleet now lives in the thurbox repository</span></li>
+              <li><a href="https://github.com/Thurbeen/thurkube" target="_blank" rel="noopener">thurkube</a> <span>Claude Code agents orchestrated on Kubernetes</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="terminal">
       <div class="container">
@@ -96,44 +283,6 @@
             <input type="text" id="termInput" class="term-input" autocomplete="off" spellcheck="false" aria-label="Terminal input">
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="container">
-        <h2 class="reveal">🛠️ Main Project</h2>
-
-        <div class="project-feature reveal">
-          <div class="project-feature-media">
-            <div class="feature-terminal">
-              <div class="term-header">
-                <span class="term-title">thurbox</span>
-              </div>
-              <div class="feature-terminal-body">
-<code><span class="t-prompt">$</span> thurbox <span class="t-flag">--sessions</span> 4</code>
-<code><span class="t-ok">✔</span> alpha  <span class="t-dim">claude-code  worktree:feat/auth</span></code>
-<code><span class="t-ok">✔</span> beta   <span class="t-dim">codex        worktree:fix/cache</span></code>
-<code><span class="t-run">▶</span> gamma  <span class="t-dim">opencode     running...</span></code>
-<code><span class="t-dim">·</span> delta  <span class="t-dim">aider        idle</span></code>
-              </div>
-            </div>
-          </div>
-          <div class="project-feature-text">
-            <p class="project-feature-eyebrow">Active · Rust</p>
-            <h3><a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener">🤖 Thurbox</a></h3>
-            <p>A TUI agentic IDE. Run Claude Code, Codex, opencode, aider — or any CLI agent you define — side by side in persistent tmux panes that survive crashes and restarts.</p>
-            <ul class="feature-points">
-              <li>Sessions, agents and git worktrees as first-class citizens</li>
-              <li>Built-in MCP server so agents can drive Thurbox itself</li>
-              <li>SQLite-backed state, extensions for Jira, Linear, GitHub &amp; more</li>
-            </ul>
-            <div class="feature-ctas">
-              <a href="https://thurbox.thurbeen.eu/" target="_blank" rel="noopener" class="btn btn-primary">Website</a>
-              <a href="https://github.com/Thurbeen/thurbox" target="_blank" rel="noopener" class="btn btn-secondary">Source</a>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -211,7 +360,7 @@
           </div>
           <div class="stack-category">
             <h3>🤖 AI</h3>
-            <div class="stack-tags"><span>Claude Code</span><span>Azure OpenAI</span><span>MCP</span></div>
+            <div class="stack-tags"><span>Fleet</span><span>thurbox</span><span>Claude Code</span><span>Codex</span><span>herdr</span><span>Azure OpenAI</span><span>MCP</span></div>
           </div>
           <div class="stack-category">
             <h3>🐧 OS</h3>
@@ -299,7 +448,7 @@
             </span>
             <span class="link-body">
               <h3>GitHub</h3>
-              <p>Thurbox and the tools and plugins around it.</p>
+              <p>Fleet, thurbox and the plugins, mods and skills around them.</p>
               <span class="link-proto muted">Code</span>
             </span>
           </a>
@@ -332,10 +481,9 @@
     </div>
   </footer>
 
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">▲</button>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">▲</button>
 
-  <!-- HUD status bar (decorative game chrome) -->
-  <div class="hud-bar" aria-hidden="true" role="presentation">
+  <div class="hud-bar" aria-hidden="true">
     <span class="hud-bar__seg">
       <span class="hud-bar__live"></span>
       <span class="k">System</span>
@@ -349,6 +497,10 @@
       <span class="k">Stack</span>
       <span class="v">Azure/K8s</span>
     </span>
+    <span class="hud-bar__seg hud-bar__seg--hide-sm">
+      <span class="k">Build</span>
+      <span class="v" data-live="version">v3.31.6</span>
+    </span>
     <span class="hud-bar__seg">
       <span class="k">Loc</span>
       <span class="v">Paris</span>
@@ -356,36 +508,95 @@
   </div>
 
   <script>
-    /* ── Scroll reveal ─────────────────────────────────────── */
-    const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ── Live-panel CRT sweep ──────────────────────────────────
-       The sweep is paused in CSS by default. There is no CSS way to key
-       animation-play-state off viewport position, so an observer adds
-       .is-live. Pausing rather than stopping preserves the phase across
-       re-entry. */
-    const sweepPanels = document.querySelectorAll('.term-widget, .feature-terminal');
-    if (sweepPanels.length && 'IntersectionObserver' in window) {
-      const sweepObs = new IntersectionObserver((entries) => {
-        entries.forEach(e => e.target.classList.toggle('is-live', e.isIntersecting));
-      }, { threshold: 0 });
-      sweepPanels.forEach(p => sweepObs.observe(p));
+    document.querySelectorAll('[data-stagger]').forEach(group => {
+      [...group.children].forEach((child, i) => child.style.setProperty('--i', i));
+    });
+
+    function onceVisible(elements, callback, options) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { callback(e.target); observer.unobserve(e.target); } });
+      }, options);
+      elements.forEach(el => observer.observe(el));
     }
 
-    /* ── Hero tags stagger ─────────────────────────────────── */
+    onceVisible(document.querySelectorAll('.reveal'), el => el.classList.add('visible'),
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    const livePanelObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => e.target.classList.toggle('is-live', e.isIntersecting));
+    }, { threshold: 0 });
+    document.querySelectorAll('.term-widget, .feature-terminal, [data-live-panel]').forEach(p => livePanelObs.observe(p));
+
     document.querySelectorAll('.hero-tags span').forEach((tag, i) => {
       tag.style.animationDelay = `${i * 0.1}s`;
     });
 
-    /* ── Back to top ───────────────────────────────────────── */
     const backToTop = document.getElementById('backToTop');
-    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' }));
     window.addEventListener('scroll', () => {
       backToTop.classList.toggle('visible', window.scrollY > 600);
     }, { passive: true });
+
+    function applyLiveStats(live) {
+      document.querySelectorAll('[data-live]').forEach(el => {
+        const value = live[el.dataset.live];
+        if (value !== undefined && value !== null && value !== '') el.textContent = value;
+      });
+    }
+
+    function countUp(el) {
+      const target = Number(el.textContent);
+      if (prefersReducedMotion || !Number.isFinite(target) || target <= 0) return;
+      const start = performance.now();
+      const durationMs = 900;
+      const frame = (now) => {
+        const progress = Math.min(1, (now - start) / durationMs);
+        el.textContent = Math.round(target * (1 - (1 - progress) ** 3));
+        if (progress < 1) requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    fetch('live.json', { cache: 'no-cache' })
+      .then(res => (res.ok ? res.json() : {}))
+      .catch(() => ({}))
+      .then(live => {
+        applyLiveStats(live);
+        onceVisible(document.querySelectorAll('[data-count]'), countUp, { threshold: 0.6 });
+      });
+
+    const TYPE_CHAR_MS = 32;
+    const OUTPUT_LINE_MS = 90;
+
+    function typewrite(panel) {
+      const lines = [...panel.querySelectorAll('.feature-terminal-body code')];
+      let at = 300;
+      lines.forEach((line, index) => {
+        const text = line.querySelector('.tw-text');
+        if (!text) {
+          setTimeout(() => line.classList.remove('tw-hidden'), at);
+          at += OUTPUT_LINE_MS;
+          return;
+        }
+        const full = text.textContent;
+        setTimeout(() => {
+          text.textContent = '';
+          line.classList.remove('tw-hidden');
+          line.classList.add('tw-typing');
+        }, at);
+        [...full].forEach((ch, i) => setTimeout(() => { text.textContent += ch; }, at + (i + 1) * TYPE_CHAR_MS));
+        at += (full.length + 1) * TYPE_CHAR_MS + 350;
+        if (index < lines.length - 1) setTimeout(() => line.classList.remove('tw-typing'), at);
+      });
+    }
+
+    const typewriterPanels = document.querySelectorAll('[data-typewriter]');
+    if (!prefersReducedMotion) {
+      typewriterPanels.forEach(panel => panel.querySelectorAll('.feature-terminal-body code').forEach(l => l.classList.add('tw-hidden')));
+      onceVisible(typewriterPanels, typewrite, { threshold: 0.4 });
+    }
 
     /* ── Bluesky feed (public AT Protocol AppView, no auth) ── */
     const BSKY_HANDLE = 'magicletur.eurosky.social';
@@ -526,12 +737,12 @@
     const termInput = document.getElementById('termInput');
     const commands = {
       help: () => `Available commands:\n  <span class="t-prompt">whoami</span>    — About me\n  <span class="t-prompt">skills</span>    — Tech stack\n  <span class="t-prompt">projects</span>  — Current projects\n  <span class="t-prompt">posts</span>     — Latest Bluesky posts\n  <span class="t-prompt">contact</span>   — How to reach me\n  <span class="t-prompt">neofetch</span>  — System info 🦙\n  <span class="t-prompt">sudo rm -rf /</span> — Don't.\n  <span class="t-prompt">clear</span>     — Clear terminal`,
-      whoami: () => `🦙 Arthur Cesare-Herriau\n⚡ DevOps Engineer @ Metyis — Paris\n🎓 ENSEIRB-MATMECA — Electrical Engineering & Robotics\n🤖 Building Thurbox, a TUI agentic IDE\n🐧 I use Arch, btw.`,
-      skills: () => `💻 <span class="t-attr">Languages:</span>  Python, Rust, Shell, TypeScript, YAML\n☁️ <span class="t-attr">Cloud:</span>      Azure, Kubernetes, Docker, Terraform\n🔄 <span class="t-attr">CI/CD:</span>      GitHub Actions, GitLab CI, ArgoCD\n🤖 <span class="t-attr">AI:</span>         Claude Code, Azure OpenAI, MCP\n🐧 <span class="t-attr">OS:</span>         Arch Linux (btw.)`,
-      projects: () => `🤖 <a href="https://thurbox.thurbeen.eu/" target="_blank">Thurbox</a> — TUI agentic IDE, my main project (Rust)`,
+      whoami: () => `🦙 Arthur Cesare-Herriau\n⚡ DevOps Engineer @ Metyis — Paris\n🎓 ENSEIRB-MATMECA — Electrical Engineering & Robotics\n🤖 Building Fleet and thurbox — coding agents on any machine\n🐧 I use Arch, btw.`,
+      skills: () => `💻 <span class="t-attr">Languages:</span>  Python, Rust, Shell, TypeScript, YAML\n☁️ <span class="t-attr">Cloud:</span>      Azure, Kubernetes, Docker, Terraform\n🔄 <span class="t-attr">CI/CD:</span>      GitHub Actions, GitLab CI, ArgoCD\n🤖 <span class="t-attr">AI:</span>         Fleet, thurbox, Claude Code, Codex, MCP\n🐧 <span class="t-attr">OS:</span>         Arch Linux (btw.)`,
+      projects: () => `🤖 <a href="https://thurbox.thurbeen.eu/" target="_blank">Fleet + thurbox</a> — coding agents on any machine, reconciled like Kubernetes (Rust)\n🛰️ <a href="https://github.com/Thurbeen/vega" target="_blank">VEGA</a>           — Mission Control on Fleet\n🔍 <a href="https://github.com/Thurbeen/fleet-reviewer" target="_blank">fleet-reviewer</a> — a review Task per pull request\n🏭 <a href="https://github.com/Thurbeen/fleet-factory" target="_blank">fleet-factory</a>  — ticket board to production, as code\n🧩 <a href="https://thurbox.thurbeen.eu/mods.html" target="_blank">mods</a> · <a href="https://thurbox.thurbeen.eu/fleet-plugins.html" target="_blank">plugins</a>   — the galleries`,
       posts: () => { document.getElementById('bluesky').scrollIntoView({ behavior: 'smooth' }); return `🦋 Scrolling to the latest posts from <a href="https://bsky.app/profile/magicletur.eurosky.social" target="_blank">@magicletur.eurosky.social</a>...`; },
       contact: () => `🪪 <a href="https://sifa.id/p/arthurcesare.eurosky.social" target="_blank">Sifa</a>         — @arthurcesare.eurosky.social (AT Protocol)\n🦋 <a href="https://bsky.app/profile/magicletur.eurosky.social" target="_blank">Bluesky</a>      — @magicletur.eurosky.social\n🐙 <a href="https://github.com/LeTuR" target="_blank">GitHub</a>       — LeTuR\n💼 <a href="https://www.linkedin.com/in/arthur-cesar%C3%A9-herriau-a4a017153/" target="_blank">LinkedIn</a>     — legacy, but still alive`,
-      neofetch: () => `<span class="t-tag">        /\\        </span>  <span class="t-attr">ach</span>@<span class="t-attr">portfolio</span>\n<span class="t-tag">       /  \\       </span>  ──────────────\n<span class="t-tag">      / 🦙 \\      </span>  <span class="t-attr">OS:</span> Arch Linux x86_64\n<span class="t-tag">     /      \\     </span>  <span class="t-attr">Host:</span> Talos K8s Cluster\n<span class="t-tag">    /   Arch  \\    </span>  <span class="t-attr">Kernel:</span> 6.19.9-arch1-1\n<span class="t-tag">   /    Linux  \\   </span>  <span class="t-attr">Shell:</span> zsh 5.9\n<span class="t-tag">  /     btw.    \\  </span>  <span class="t-attr">Editor:</span> Thurbox 🤖\n<span class="t-tag"> /_______________\\ </span>  <span class="t-attr">Theme:</span> Thurarch Doom 🔥`,
+      neofetch: () => `<span class="t-tag">        /\\        </span>  <span class="t-attr">ach</span>@<span class="t-attr">portfolio</span>\n<span class="t-tag">       /  \\       </span>  ──────────────\n<span class="t-tag">      / 🦙 \\      </span>  <span class="t-attr">OS:</span> Arch Linux x86_64\n<span class="t-tag">     /      \\     </span>  <span class="t-attr">Host:</span> Talos K8s Cluster\n<span class="t-tag">    /   Arch  \\    </span>  <span class="t-attr">Kernel:</span> 6.19.9-arch1-1\n<span class="t-tag">   /    Linux  \\   </span>  <span class="t-attr">Shell:</span> zsh 5.9\n<span class="t-tag">  /     btw.    \\  </span>  <span class="t-attr">Editor:</span> thurbox on Fleet 🤖\n<span class="t-tag"> /_______________\\ </span>  <span class="t-attr">Theme:</span> Thurarch Doom 🔥`,
       'sudo rm -rf /': () => `<span class="t-tag">🚨 Nice try.</span> The llama is watching. 🦙👀`,
       clear: () => 'CLEAR',
     };
