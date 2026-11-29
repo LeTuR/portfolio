@@ -582,18 +582,6 @@ h2::after {
 .project-feature-text p { font-size: 0.94rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 14px; }
 .project-feature-text p strong { color: var(--text-primary); font-weight: 600; }
 
-.feature-points { list-style: none; margin: 0 0 18px; padding: 0; }
-
-.feature-points li {
-  position: relative;
-  padding-left: 20px;
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  margin-bottom: 6px;
-}
-
-.feature-points li::before { content: '\25B6'; position: absolute; left: 0; font-size: 0.7em; top: 0.35em; color: var(--doom-red-bright); }
-
 .feature-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
 
 @media (min-width: 820px) {
@@ -742,7 +730,6 @@ h2::after {
 }
 
 .t-prompt { color: var(--green); }
-.t-flag { color: var(--purple); }
 .t-ok { color: var(--green); }
 .t-run { color: var(--yellow); }
 .t-dim { color: var(--text-muted); }
